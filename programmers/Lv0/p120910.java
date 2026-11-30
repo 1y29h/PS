@@ -1,0 +1,10 @@
+public class p120910 {
+    // ----------------------------------------------------------------------
+    // https://school.programmers.co.kr/learn/courses/30/lessons/120910
+    // 세균 증식
+    // ----------------------------------------------------------------------
+
+    public int solution(int n, int t) {
+        return n * (int) Math.pow(2, t);
+    }
+}
